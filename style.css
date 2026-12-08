@@ -1,0 +1,381 @@
+/* =========================================================
+   VARIABEL GLOBAL (3 Warna Kuning Utama & Teks Kontras)
+========================================================= */
+:root {
+  --yellow-1: #fdf08a;         /* Kuning Terang: Latar belakang utama */
+  --yellow-2: #f6df36;         /* Kuning Cerah: Permukaan kartu, navbar, footer */
+  --yellow-3: #dcb800;         /* Kuning Emas Tua: Border, aksen & tombol */
+  --text-dark: #292100;        /* Cokelat-emas sangat gelap untuk teks utama */
+  --text-muted-gold: #544400;  /* Cokelat-emas sedang untuk paragraf deskripsi */
+}
+
+/* Scroll halus saat klik menu navigasi */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Pengaturan dasar body */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--yellow-1);
+  color: var(--text-dark);
+  line-height: 1.75;
+}
+
+/* =========================================================
+   STRIP WARNA & NAVBAR
+========================================================= */
+.color-strip {
+  height: 8px;
+  background: linear-gradient(
+    90deg,
+    var(--yellow-1) 0%,
+    var(--yellow-1) 33.3%,
+    var(--yellow-2) 33.3%,
+    var(--yellow-2) 66.6%,
+    var(--yellow-3) 66.6%,
+    var(--yellow-3) 100%
+  );
+}
+
+.navbar {
+  background-color: var(--yellow-2);
+  border-bottom: 2px solid var(--yellow-3);
+}
+
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--text-dark) !important;
+}
+
+.nav-link {
+  color: var(--text-dark) !important;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.nav-link:hover {
+  opacity: 0.7;
+}
+
+.custom-toggler {
+  border-color: var(--yellow-3);
+}
+
+/* Tombol Switcher 2 Bahasa (ID / EN) */
+.lang-switcher {
+  background-color: var(--yellow-1);
+  border: 2px solid var(--yellow-3);
+  border-radius: 50px;
+  padding: 2px;
+  display: inline-flex;
+  gap: 4px;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-dark);
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 50px;
+  transition: all 0.2s ease;
+}
+
+.lang-btn.active {
+  background-color: var(--yellow-3);
+  color: var(--text-dark);
+}
+
+/* =========================================================
+   HERO SECTION & FOTO PROFIL (pp.jpeg)
+========================================================= */
+.hero-section {
+  padding: 5rem 0 4.5rem;
+  background-color: var(--yellow-1);
+  border-bottom: 2px solid var(--yellow-3);
+}
+
+.welcome-badge {
+  display: inline-block;
+  background-color: var(--yellow-2);
+  color: var(--text-dark);
+  border: 2px solid var(--yellow-3);
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-weight: 800;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.hero-name {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text-dark);
+}
+
+.hero-subtitle {
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.hero-desc {
+  color: var(--text-muted-gold);
+  font-weight: 500;
+}
+
+/* Bingkai foto profil */
+.pp-wrapper {
+  position: relative;
+  display: inline-block;
+  padding: 8px;
+  border-radius: 24px;
+  background: linear-gradient(145deg, var(--yellow-2), var(--yellow-3));
+  border: 2px solid var(--yellow-3);
+  box-shadow: 0 14px 30px rgba(220, 184, 0, 0.35);
+}
+
+.pp-img {
+  width: 245px;
+  height: 245px;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+  background-color: var(--yellow-1);
+}
+
+/* =========================================================
+   SECTION UMUM & KARTU (CARDS)
+========================================================= */
+section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-weight: 800;
+  font-size: 1.8rem;
+  margin-bottom: 0.4rem;
+  color: var(--text-dark);
+}
+
+.section-line {
+  width: 72px;
+  height: 5px;
+  border-radius: 4px;
+  background-color: var(--yellow-3);
+  margin-bottom: 2rem;
+}
+
+.custom-card {
+  background-color: var(--yellow-2);
+  border: 2px solid var(--yellow-3);
+  border-radius: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.custom-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(220, 184, 0, 0.4);
+}
+
+.about-card {
+  border-left: 8px solid var(--yellow-3);
+}
+
+.card-desc {
+  color: var(--text-muted-gold);
+}
+
+.cert-institution {
+  color: var(--text-dark);
+}
+
+/* =========================================================
+   GAMBAR PROJEK & SERTIFIKAT
+========================================================= */
+.media-frame {
+  background-color: var(--yellow-1);
+  border-bottom: 2px solid var(--yellow-3);
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+}
+
+.media-frame img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.custom-card:hover .media-frame img {
+  transform: scale(1.03);
+}
+
+.cert-frame img {
+  height: 380px;
+  object-fit: contain;
+  background-color: var(--yellow-1);
+  padding: 14px;
+}
+
+.badge-yellow {
+  background-color: var(--yellow-3);
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+/* =========================================================
+   DAFTAR SKILL (TANPA PERSENTASE)
+========================================================= */
+.skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-item {
+  background-color: var(--yellow-2);
+  border: 2px solid var(--yellow-3);
+  border-left: 7px solid var(--yellow-3);
+  border-radius: 14px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  height: 100%;
+  color: var(--text-dark);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.skill-item:hover {
+  background-color: var(--yellow-3);
+  transform: translateX(4px);
+}
+
+.skill-icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: var(--yellow-1);
+  border: 2px solid var(--yellow-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.skill-icon-box i {
+  color: var(--text-dark);
+  font-size: 1.25rem;
+}
+
+.skill-title {
+  font-weight: 800;
+  font-size: 1.02rem;
+  margin-bottom: 4px;
+  color: var(--text-dark);
+}
+
+.skill-detail {
+  font-size: 0.9rem;
+  color: var(--text-muted-gold);
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.skill-item:hover .skill-detail {
+  color: var(--text-dark);
+}
+
+/* =========================================================
+   TOMBOL, KONTAK EMAIL, MODAL & FOOTER
+========================================================= */
+.btn-gold {
+  background-color: var(--yellow-3);
+  color: var(--text-dark);
+  font-weight: 800;
+  border: 2px solid var(--yellow-3);
+  border-radius: 10px;
+  padding: 10px 22px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--yellow-2);
+  border-color: var(--yellow-3);
+  color: var(--text-dark);
+  transform: translateY(-2px);
+}
+
+.btn-gold-outline {
+  background-color: var(--yellow-2);
+  color: var(--text-dark);
+  font-weight: 700;
+  border: 2px solid var(--yellow-3);
+  border-radius: 10px;
+  padding: 10px 22px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-gold-outline:hover {
+  background-color: var(--yellow-3);
+  color: var(--text-dark);
+  transform: translateY(-2px);
+}
+
+.contact-link {
+  text-decoration: none;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 24px;
+  background-color: var(--yellow-1);
+  border: 2px solid var(--yellow-3);
+  border-radius: 14px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-link:hover {
+  background-color: var(--yellow-3);
+  color: var(--text-dark);
+  transform: translateY(-2px);
+}
+
+.contact-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background-color: var(--yellow-2);
+  border: 2px solid var(--yellow-3);
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  flex-shrink: 0;
+}
+
+/* Modal Preview Gambar */
+.custom-modal-content {
+  background-color: var(--yellow-1);
+  border: 3px solid var(--yellow-3);
+}
+
+.custom-modal-header {
+  background-color: var(--yellow-2);
+  border-bottom: 2px solid var(--yellow-3);
+}
+
+footer {
+  background-color: var(--yellow-2);
+  border-top: 2px solid var(--yellow-3);
+  color: var(--text-dark);
+  font-size: 0.92rem;
+}

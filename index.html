@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Pengaturan karakter dan responsivitas layar perangkat -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calinda Qumyllaila Putri | Portfolio</title>
+
+  <!-- Import Bootstrap 5 CSS & Bootstrap Icons dari CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Import Font Google: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Menghubungkan file CSS eksternal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Garis dekoratif 3 gradasi warna kuning di bagian paling atas halaman -->
+  <div class="color-strip"></div>
+
+  <!-- =========================================================
+       NAVBAR (Menu Navigasi & Pengalih Bahasa ID / EN)
+  ========================================================== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <!-- Nama / Logo Brand -->
+      <a class="navbar-brand" href="#">CALINDA.</a>
+
+      <!-- Tombol Switcher Bahasa & Hamburger Menu Mobile -->
+      <div class="d-flex align-items-center gap-3 order-lg-3">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" id="btn-id" onclick="setLang('id')">ID</button>
+          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <!-- Daftar Tautan Navigasi -->
+      <div class="collapse navbar-collapse order-lg-2" id="navMenu">
+        <ul class="navbar-nav ms-auto me-lg-4 gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="#about" data-id="Tentang Saya" data-en="About Me">Tentang Saya</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects" data-id="Projek" data-en="Projects">Projek</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills" data-id="Keahlian" data-en="Skills">Keahlian</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#certificate" data-id="Sertifikat" data-en="Certificate">Sertifikat</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact" data-id="Kontak" data-en="Contact">Kontak</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       HERO SECTION (Kiri: Selamat Datang | Kanan Atas: pp.jpeg)
+  ========================================================== -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <!-- Kolom Kiri: Sapaan, Nama Lengkap & Deskripsi Singkat -->
+        <div class="col-lg-8 text-center text-lg-start">
+          <span class="welcome-badge">
+            <i class="bi bi-stars me-1"></i>
+            <span data-id="Selamat Datang" data-en="Welcome">Selamat Datang</span>
+          </span>
+          <h1 class="display-5 hero-name mb-3">CALINDA QUMYLLAILA PUTRI</h1>
+          <p class="lead hero-subtitle mb-3"
+             data-id="Siswi SMKN 1 Blitar — Jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT)"
+             data-en="Student at SMKN 1 Blitar — Computer Network and Telecommunications Engineering (TJKT)">
+            Siswi SMKN 1 Blitar — Jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT)
+          </p>
+          <p class="hero-desc mb-4"
+             data-id="Selamat datang di ruang portofolio digital saya. Di halaman ini, saya mendokumentasikan perjalanan belajar, eksplorasi teknis di bidang infrastruktur jaringan, perancangan basis data, hingga pengembangan aplikasi fungsional yang saya kerjakan selama menempuh pendidikan kejuruan."
+             data-en="Welcome to my digital portfolio space. On this page, I document my learning journey, technical explorations in network infrastructure, database design, and functional application development completed during my vocational studies.">
+            Selamat datang di ruang portofolio digital saya. Di halaman ini, saya mendokumentasikan perjalanan belajar, eksplorasi teknis di bidang infrastruktur jaringan, perancangan basis data, hingga pengembangan aplikasi fungsional yang saya kerjakan selama menempuh pendidikan kejuruan.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2">
+            <a href="#projects" class="btn btn-gold" data-id="Eksplorasi Projek" data-en="Explore Projects">Eksplorasi Projek</a>
+            <a href="#about" class="btn btn-gold-outline" data-id="Kenali Lebih Dekat" data-en="Get to Know Me">Kenali Lebih Dekat</a>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan Atas: Foto Profil (pp.jpeg) -->
+        <div class="col-lg-4 text-center text-lg-end">
+          <div class="pp-wrapper">
+            <img
+              src="pp.jpeg"
+              alt="Calinda Qumyllaila Putri"
+              class="pp-img"
+              onerror="this.src='https://placehold.co/400x400/f6df36/292100?text=pp.jpeg'"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       SECTION 1: TENTANG SAYA (ABOUT ME)
+  ========================================================== -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title" data-id="Tentang Saya" data-en="About Me">Tentang Saya</h2>
+      <div class="section-line"></div>
+
+      <div class="custom-card about-card p-4 p-md-5">
+        <p class="fs-5 mb-3 fw-bold"
+           data-id="Saya adalah siswi SMKN 1 Blitar jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT)."
+           data-en="I am a student at SMKN 1 Blitar majoring in Computer Network and Telecommunications Engineering (TJKT).">
+          Saya adalah siswi SMKN 1 Blitar jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT).
+        </p>
+        <p class="card-desc mb-3 fw-medium"
+           data-id="Sebagai pelajar di bidang teknologi informasi dan komunikasi, saya memiliki ketertarikan mendalam terhadap bagaimana sebuah sistem komputer saling terhubung, bertukar data secara aman, serta berjalan stabil di balik layar. Selama menempuh pembelajaran praktik di bengkel TJKT SMKN 1 Blitar, saya terbiasa menangani perancangan topologi jaringan lokal maupun luas, konfigurasi perangkat router, pengelolaan layanan server, hingga analisis gangguan koneksi."
+           data-en="As a student in information and communication technology, I have a deep interest in how computer systems connect, exchange data securely, and run reliably behind the scenes. Throughout hands-on lab sessions at SMKN 1 Blitar's TJKT department, I have gained experience designing local and wide-area network topologies, configuring router devices, managing server services, and troubleshooting connectivity issues.">
+          Sebagai pelajar di bidang teknologi informasi dan komunikasi, saya memiliki ketertarikan mendalam terhadap bagaimana sebuah sistem komputer saling terhubung, bertukar data secara aman, serta berjalan stabil di balik layar. Selama menempuh pembelajaran praktik di bengkel TJKT SMKN 1 Blitar, saya terbiasa menangani perancangan topologi jaringan lokal maupun luas, konfigurasi perangkat router, pengelolaan layanan server, hingga analisis gangguan koneksi.
+        </p>
+        <p class="card-desc mb-0 fw-medium"
+           data-id="Tidak berhenti pada lapisan infrastruktur fisik dan jaringan saja, saya juga memperluas kemampuan ke ranah rekayasa perangkat lunak dan manajemen basis data. Bagi saya, pemahaman yang seimbang antara arsitektur jaringan dan logika aplikasi—seperti membangun sistem database yang rapi serta aplikasi kasir yang praktis—merupakan bekal penting untuk menghadapi kebutuhan industri digital masa kini."
+           data-en="Beyond physical and network infrastructure layers, I also expand my capabilities into software engineering and database management. To me, a balanced understanding of network architecture and application logic—such as building structured database systems and practical point-of-sale applications—is an essential foundation to meet the demands of today's digital industry.">
+          Tidak berhenti pada lapisan infrastruktur fisik dan jaringan saja, saya juga memperluas kemampuan ke ranah rekayasa perangkat lunak dan manajemen basis data. Bagi saya, pemahaman yang seimbang antara arsitektur jaringan dan logika aplikasi—seperti membangun sistem database yang rapi serta aplikasi kasir yang praktis—merupakan bekal penting untuk menghadapi kebutuhan industri digital masa kini.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 2: PROJEK SAYA (databse.png & kasir.png)
+  ========================================================== -->
+  <section id="projects" class="pt-2">
+    <div class="container">
+      <h2 class="section-title" data-id="Projek Saya" data-en="My Projects">Projek Saya</h2>
+      <div class="section-line"></div>
+
+      <div class="row g-4">
+        <!-- Kartu Projek 1: databse.png -->
+        <div class="col-md-6">
+          <div class="custom-card h-100">
+            <!-- Klik gambar untuk membuka modal perbesaran -->
+            <div class="media-frame" onclick="openPreview('databse.png', 'Projek Database')">
+              <img
+                src="databse.png"
+                alt="Projek Database"
+                onerror="this.src='https://placehold.co/800x500/fdf08a/292100?text=databse.png'"
+              />
+            </div>
+            <div class="p-4">
+              <span class="badge badge-yellow mb-2" data-id="Manajemen Basis Data" data-en="Database Management">Manajemen Basis Data</span>
+              <h5 class="fw-bold mb-3" data-id="Perancangan & Pengelolaan Sistem Database" data-en="Database System Design & Management">
+                Perancangan & Pengelolaan Sistem Database
+              </h5>
+              <p class="card-desc small mb-3 fw-medium"
+                 data-id="Projek ini berfokus pada pembangunan fondasi penyimpanan data yang terstruktur, konsisten, dan efisien untuk mendukung operasional sistem informasi. Proses pengerjaannya dimulai dari pemetaan entitas, penentuan tipe data yang tepat, hingga penyusunan relasi antar tabel menggunakan kunci utama (Primary Key) dan kunci tamu (Foreign Key) guna menghindari duplikasi data."
+                 data-en="This project focuses on building a structured, consistent, and efficient data storage foundation to support information system operations. The workflow spans entity mapping, selecting accurate data types, and establishing table relationships using Primary and Foreign Keys to prevent data redundancy.">
+                Projek ini berfokus pada pembangunan fondasi penyimpanan data yang terstruktur, konsisten, dan efisien untuk mendukung operasional sistem informasi. Proses pengerjaannya dimulai dari pemetaan entitas, penentuan tipe data yang tepat, hingga penyusunan relasi antar tabel menggunakan kunci utama (Primary Key) dan kunci tamu (Foreign Key) guna menghindari duplikasi data.
+              </p>
+              <p class="card-desc small mb-0 fw-medium"
+                 data-id="Selain perancangan skema, saya juga menerapkan berbagai perintah query SQL untuk kebutuhan manipulasi data (CRUD), pengurutan laporan, serta pencarian informasi secara cepat dan akurat."
+                 data-en="In addition to schema design, I implemented various SQL queries for data manipulation (CRUD), report sorting, and fast, accurate information retrieval.">
+                Selain perancangan skema, saya juga menerapkan berbagai perintah query SQL untuk kebutuhan manipulasi data (CRUD), pengurutan laporan, serta pencarian informasi secara cepat dan akurat.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu Projek 2: kasir.png -->
+        <div class="col-md-6">
+          <div class="custom-card h-100">
+            <!-- Klik gambar untuk membuka modal perbesaran -->
+            <div class="media-frame" onclick="openPreview('kasir.png', 'Projek Aplikasi Kasir')">
+              <img
+                src="kasir.png"
+                alt="Projek Kasir"
+                onerror="this.src='https://placehold.co/800x500/fdf08a/292100?text=kasir.png'"
+              />
+            </div>
+            <div class="p-4">
+              <span class="badge badge-yellow mb-2" data-id="Aplikasi Point of Sale" data-en="Point of Sale Application">Aplikasi Point of Sale</span>
+              <h5 class="fw-bold mb-3" data-id="Aplikasi Kasir & Pencatatan Transaksi" data-en="Cashier & Transaction Recording Application">
+                Aplikasi Kasir & Pencatatan Transaksi
+              </h5>
+              <p class="card-desc small mb-3 fw-medium"
+                 data-id="Aplikasi kasir ini dirancang untuk membantu proses pencatatan penjualan harian agar lebih cepat, rapi, dan meminimalkan kesalahan perhitungan manual. Pengguna dapat memilih daftar produk, memasukkan jumlah pembelian, serta melihat kalkulasi subtotal, total akhir, dan kembalian pembayaran secara otomatis dalam satu alur antarmuka yang mudah dipahami."
+                 data-en="This cashier application is designed to streamline daily sales recording so it is faster, neater, and minimizes manual calculation errors. Users can select product items, enter purchase quantities, and view automatic subtotal, grand total, and payment change calculations within an intuitive interface.">
+                Aplikasi kasir ini dirancang untuk membantu proses pencatatan penjualan harian agar lebih cepat, rapi, dan meminimalkan kesalahan perhitungan manual. Pengguna dapat memilih daftar produk, memasukkan jumlah pembelian, serta melihat kalkulasi subtotal, total akhir, dan kembalian pembayaran secara otomatis dalam satu alur antarmuka yang mudah dipahami.
+              </p>
+              <p class="card-desc small mb-0 fw-medium"
+                 data-id="Sistem ini juga terintegrasi dengan pengelolaan data barang dan riwayat transaksi sehingga setiap keluar-masuknya stok dapat dipantau dengan lebih tertib dan terukur."
+                 data-en="The system is also integrated with product inventory management and transaction history so every stock movement can be monitored in an orderly and measurable manner.">
+                Sistem ini juga terintegrasi dengan pengelolaan data barang dan riwayat transaksi sehingga setiap keluar-masuknya stok dapat dipantau dengan lebih tertib dan terukur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3: SKILL SAYA (Daftar Keahlian Tanpa Persentase)
+  ========================================================== -->
+  <section id="skills" class="pt-2">
+    <div class="container">
+      <h2 class="section-title" data-id="Skill Saya" data-en="My Skills">Skill Saya</h2>
+      <div class="section-line"></div>
+
+      <ul class="skill-list row g-3">
+        <!-- Item Skill 1 -->
+        <li class="col-md-6">
+          <div class="skill-item">
+            <div class="skill-icon-box">
+              <i class="bi bi-hdd-network-fill"></i>
+            </div>
+            <div>
+              <div class="skill-title"
+                   data-id="Konfigurasi Jaringan Komputer (LAN / WAN & MikroTik)"
+                   data-en="Computer Network Configuration (LAN / WAN & MikroTik)">
+                Konfigurasi Jaringan Komputer (LAN / WAN & MikroTik)
+              </div>
+              <p class="skill-detail"
+                 data-id="Mampu merancang pengalamatan IP, konfigurasi dasar hingga lanjutan pada perangkat router MikroTik, manajemen bandwidth, serta pengaturan koneksi jaringan lokal dan internet."
+                 data-en="Capable of designing IP addressing, basic to advanced configuration on MikroTik routers, bandwidth management, and local as well as internet network connectivity setup.">
+                Mampu merancang pengalamatan IP, konfigurasi dasar hingga lanjutan pada perangkat router MikroTik, manajemen bandwidth, serta pengaturan koneksi jaringan lokal dan internet.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <!-- Item Skill 2 -->
+        <li class="col-md-6">
+          <div class="skill-item">
+            <div class="skill-icon-box">
+              <i class="bi bi-server"></i>
+            </div>
+            <div>
+              <div class="skill-title"
+                   data-id="Administrasi Server & Sistem Operasi Jaringan"
+                   data-en="Server & Network Operating System Administration">
+                Administrasi Server & Sistem Operasi Jaringan
+              </div>
+              <p class="skill-detail"
+                 data-id="Terbiasa melakukan instalasi dan pengelolaan sistem operasi server berbasis Linux maupun Windows, serta mengonfigurasi layanan seperti DHCP, DNS, Web Server, dan File Sharing."
+                 data-en="Experienced in installing and managing Linux and Windows server operating systems, as well as configuring core services such as DHCP, DNS, Web Server, and File Sharing.">
+                Terbiasa melakukan instalasi dan pengelolaan sistem operasi server berbasis Linux maupun Windows, serta mengonfigurasi layanan seperti DHCP, DNS, Web Server, dan File Sharing.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <!-- Item Skill 3 -->
+        <li class="col-md-6">
+          <div class="skill-item">
+            <div class="skill-icon-box">
+              <i class="bi bi-database-fill-gear"></i>
+            </div>
+            <div>
+              <div class="skill-title"
+                   data-id="Perancangan & Pengelolaan Database (SQL / MySQL)"
+                   data-en="Database Design & Management (SQL / MySQL)">
+                Perancangan & Pengelolaan Database (SQL / MySQL)
+              </div>
+              <p class="skill-detail"
+                 data-id="Memahami pembuatan skema basis data relasional, normalisasi tabel, relasi antar entitas, serta penulisan query SQL untuk pengolahan dan pemeliharaan integritas data."
+                 data-en="Proficient in creating relational database schemas, table normalization, entity relationships, and writing SQL queries for data processing and integrity maintenance.">
+                Memahami pembuatan skema basis data relasional, normalisasi tabel, relasi antar entitas, serta penulisan query SQL untuk pengolahan dan pemeliharaan integritas data.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <!-- Item Skill 4 -->
+        <li class="col-md-6">
+          <div class="skill-item">
+            <div class="skill-icon-box">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <div>
+              <div class="skill-title"
+                   data-id="Pengembangan Web & Antarmuka (HTML, CSS, Bootstrap)"
+                   data-en="Web & Interface Development (HTML, CSS, Bootstrap)">
+                Pengembangan Web & Antarmuka (HTML, CSS, Bootstrap)
+              </div>
+              <p class="skill-detail"
+                 data-id="Mampu menyusun struktur halaman web yang rapi, responsif di berbagai ukuran layar, dan mudah digunakan untuk menampilkan informasi maupun antarmuka aplikasi."
+                 data-en="Able to build clean, responsive web page structures across multiple screen sizes that are user-friendly for presenting information and application interfaces.">
+                Mampu menyusun struktur halaman web yang rapi, responsif di berbagai ukuran layar, dan mudah digunakan untuk menampilkan informasi maupun antarmuka aplikasi.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <!-- Item Skill 5 -->
+        <li class="col-md-6">
+          <div class="skill-item">
+            <div class="skill-icon-box">
+              <i class="bi bi-router-fill"></i>
+            </div>
+            <div>
+              <div class="skill-title"
+                   data-id="Routing, Switching, VLAN & Subnetting IP"
+                   data-en="Routing, Switching, VLAN & IP Subnetting">
+                Routing, Switching, VLAN & Subnetting IP
+              </div>
+              <p class="skill-detail"
+                 data-id="Menguasai perhitungan pembagian blok jaringan (VLSM/CIDR), segmentasi jaringan menggunakan VLAN, serta pengaturan jalur komunikasi antar segmen melalui static maupun dynamic routing."
+                 data-en="Skilled in network block calculation (VLSM/CIDR), network segmentation using VLANs, and configuring communication paths across segments via static and dynamic routing.">
+                Menguasai perhitungan pembagian blok jaringan (VLSM/CIDR), segmentasi jaringan menggunakan VLAN, serta pengaturan jalur komunikasi antar segmen melalui static maupun dynamic routing.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <!-- Item Skill 6 -->
+        <li class="col-md-6">
+          <div class="skill-item">
+            <div class="skill-icon-box">
+              <i class="bi bi-tools"></i>
+            </div>
+            <div>
+              <div class="skill-title"
+                   data-id="Perakitan, Pengkabelan & Troubleshooting Sistem"
+                   data-en="Assembly, Cabling & System Troubleshooting">
+                Perakitan, Pengkabelan & Troubleshooting Sistem
+              </div>
+              <p class="skill-detail"
+                 data-id="Terampil dalam perakitan komponen PC, crimping kabel jaringan UTP sesuai standar, pengujian konektivitas fisik, serta identifikasi dan perbaikan gangguan perangkat keras maupun lunak."
+                 data-en="Skilled in PC hardware assembly, UTP network cable crimping according to standards, physical connectivity testing, as well as identifying and resolving hardware and software issues.">
+                Terampil dalam perakitan komponen PC, crimping kabel jaringan UTP sesuai standar, pengujian konektivitas fisik, serta identifikasi dan perbaikan gangguan perangkat keras maupun lunak.
+              </p>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4: SERTIFIKAT UTK (sertif.jpeg)
+  ========================================================== -->
+  <section id="certificate" class="pt-2">
+    <div class="container">
+      <h2 class="section-title" data-id="Sertifikat UTK Saya" data-en="My UTK Certificate">Sertifikat UTK Saya</h2>
+      <div class="section-line"></div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="custom-card">
+            <!-- Klik gambar sertifikat untuk membuka tampilan penuh -->
+            <div class="media-frame cert-frame" onclick="openPreview('sertif.jpeg', 'Sertifikat UTK - Calinda Qumyllaila Putri')">
+              <img
+                src="sertif.jpeg"
+                alt="Sertifikat UTK"
+                onerror="this.src='https://placehold.co/900x550/fdf08a/292100?text=sertif.jpeg'"
+              />
+            </div>
+            <div class="p-4 p-md-5">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-3">
+                <div>
+                  <span class="badge badge-yellow mb-2" data-id="Sertifikasi Kompetensi Kejuruan" data-en="Vocational Competency Certification">
+                    Sertifikasi Kompetensi Kejuruan
+                  </span>
+                  <h4 class="fw-bold mb-1" data-id="Sertifikat Uji Terampil Kompetensi (UTK)" data-en="Competency Skill Test Certificate (UTK)">
+                    Sertifikat Uji Terampil Kompetensi (UTK)
+                  </h4>
+                  <p class="fw-semibold mb-0 cert-institution">
+                    SMKN 1 Blitar — Teknik Jaringan Komputer dan Telekomunikasi (TJKT)
+                  </p>
+                </div>
+                <button class="btn btn-gold" onclick="openPreview('sertif.jpeg', 'Sertifikat UTK')">
+                  <i class="bi bi-zoom-in me-1"></i>
+                  <span data-id="Perbesar Sertifikat" data-en="Enlarge Certificate">Perbesar Sertifikat</span>
+                </button>
+              </div>
+              <p class="card-desc mb-0 fw-medium"
+                 data-id="Sertifikat ini merupakan bukti pengakuan atas pencapaian standar keterampilan praktis dalam evaluasi Uji Terampil Kompetensi (UTK) di SMKN 1 Blitar. Penilaian mencakup ketepatan perancangan topologi, konfigurasi perangkat jaringan, administrasi layanan sistem, kedisiplinan prosedur kerja, serta kemampuan menyelesaikan studi kasus teknis secara mandiri dan terukur."
+                 data-en="This certificate serves as official recognition of achieving practical skill standards in the Competency Skill Test (UTK) evaluation at SMKN 1 Blitar. The assessment covers accuracy in topology design, network device configuration, system service administration, adherence to work procedures, and the ability to resolve technical case studies independently and accurately.">
+                Sertifikat ini merupakan bukti pengakuan atas pencapaian standar keterampilan praktis dalam evaluasi Uji Terampil Kompetensi (UTK) di SMKN 1 Blitar. Penilaian mencakup ketepatan perancangan topologi, konfigurasi perangkat jaringan, administrasi layanan sistem, kedisiplinan prosedur kerja, serta kemampuan menyelesaikan studi kasus teknis secara mandiri dan terukur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 5: KONTAK (Hanya Email: aloeloelinnn@gmail.com)
+  ========================================================== -->
+  <section id="contact" class="pt-2 pb-5">
+    <div class="container">
+      <h2 class="section-title" data-id="Kontak" data-en="Contact">Kontak</h2>
+      <div class="section-line"></div>
+
+      <div class="custom-card p-4 p-md-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <h4 class="fw-bold mb-2"
+                data-id="Mari Terhubung & Berdiskusi"
+                data-en="Let's Connect & Discuss">
+              Mari Terhubung & Berdiskusi
+            </h4>
+            <p class="card-desc mb-0 fw-medium"
+               data-id="Apabila Anda memiliki pertanyaan seputar projek yang telah saya kerjakan, ingin berdiskusi mengenai bidang Teknik Jaringan Komputer dan Telekomunikasi, atau membuka peluang kolaborasi dan pembelajaran baru, silakan hubungi saya secara langsung melalui alamat email resmi di samping."
+               data-en="If you have any questions regarding the projects I have worked on, would like to discuss Computer Network and Telecommunications Engineering, or have opportunities for collaboration and learning, please feel free to reach out directly via my official email address.">
+              Apabila Anda memiliki pertanyaan seputar projek yang telah saya kerjakan, ingin berdiskusi mengenai bidang Teknik Jaringan Komputer dan Telekomunikasi, atau membuka peluang kolaborasi dan pembelajaran baru, silakan hubungi saya secara langsung melalui alamat email resmi di samping.
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <a href="mailto:aloeloelinnn@gmail.com" class="contact-link">
+              <div class="contact-icon">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div>
+                <div class="small card-desc fw-semibold" data-id="Alamat Email Resmi" data-en="Official Email Address">Alamat Email Resmi</div>
+                <div class="fw-bold fs-6">aloeloelinnn@gmail.com</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-0 fw-semibold">
+        &copy; 2026 <strong>CALINDA QUMYLLAILA PUTRI</strong> — SMKN 1 Blitar (TJKT)
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL LIGHTBOX (Untuk Perbesar Gambar Projek & Sertifikat)
+  ========================================================== -->
+  <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content custom-modal-content">
+        <div class="modal-header custom-modal-header">
+          <h6 class="modal-title fw-bold" id="modalTitle">Preview</h6>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center p-3">
+          <img id="modalImg" src="" alt="Preview" class="img-fluid rounded" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import Bootstrap 5 JavaScript Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Menghubungkan file JavaScript eksternal -->
+  <script src="script.js"></script>
+</body>
+</html>
